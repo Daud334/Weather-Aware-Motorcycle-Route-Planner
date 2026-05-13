@@ -1,0 +1,15 @@
+Application purpose:
+The system is a weather-aware route planner designed specifically for
+motorcycle commuters.
+Routing constraints:
+- The system must calculate the path using a motorcycle routing profile.
+- The system must extract geographic waypoints along the route at a
+user-configurable granularity (default: 1km).
+Weather evaluation logic:
+- The system must evaluate the forecast at each individual waypoint.
+- If the precipitation at any waypoint is greater than a given threshold
+(default: 0mm), the system must flag the entire route with a rain warning.
+- If the temperature at any waypoint is greater than a given threshold
+(default: 35 °C), the system must flag the entire route with a heat warning.
+- If neither threshold is breached at any waypoint, the route is evaluated as
+clear.
